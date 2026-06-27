@@ -1,8 +1,7 @@
 import pandas as pd
 
 # Load dataset
-df = pd.read_csv("sales_data (1).csv")
-
+df = pd.read_csv("sales_data.csv")
 # Display first 5 rows
 print("=" * 50)
 print("First 5 Rows")
